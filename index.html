@@ -9,16 +9,27 @@
 #trailer{position:relative;display:block;margin:0;padding:0;width:100%;border:0;border-radius:26px;box-shadow:none;background:transparent}
 #trailer span{position:absolute;bottom:7%;left:4%;display:flex;align-items:center;gap:.65em;color:white;background:#211a19ed;border:2px solid white;padding:.7em 1.05em;border-radius:99px;font-size:clamp(.875rem,1.2vw,1rem)}
 #trailer svg{fill:white;width:14px}
-.privacy{font-size:1rem;font-weight:700;text-decoration:underline;text-underline-offset:.22em}.privacy:hover{color:var(--red)}footer{text-align:center}</style></head>
+.privacy{font-size:1rem;font-weight:700;text-decoration:underline;text-underline-offset:.22em}.privacy:hover{color:var(--red)}footer{text-align:center}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;overflow:visible}
+.shots a{min-width:0}.shots img{height:auto;border-radius:16px}
+.shots a:focus-visible{outline:3px solid var(--red);outline-offset:6px;border-radius:16px}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.shots{grid-template-columns:1fr;gap:20px}}
+</style></head>
 <body><header><nav><a class="brand" href="./"><svg viewBox="0 0 40 36" fill="currentColor" aria-hidden="true"><ellipse cx="14" cy="7" rx="4.6" ry="6.5"/><ellipse cx="26" cy="7" rx="4.6" ry="6.5"/><ellipse cx="5" cy="16" rx="4.4" ry="6"/><ellipse cx="35" cy="16" rx="4.4" ry="6"/><path d="M7 29Q7 24 15 17Q20 12 25 17Q33 24 33 29C33 39 23 33 20 33S7 39 7 29"/></svg>MaraLab Games</a><a href="#jeu">Ciao Panino !</a><a class="btn" href="#contact">Contact</a></nav></header>
 <main><section class="hero"><div class="wrap"><div><div class="label">Studio de jeux mobiles</div><h1>MaraLab<br><span>Games</span></h1>
 <p>Chez MaraLab Games, on fait voler des burgers et on laisse Blade, notre bouledogue, lancer la partie d’un coup de truffe.</p>
 <a class="btn" href="#jeu">Découvrir le jeu</a><button id="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0L16 8 2 16Z"/></svg>Voir l’intro</button></div>
 <div class="art"><svg viewBox="0 0 90 90" aria-hidden="true"><path d="M42 3Q44 40 80 43Q44 46 42 83Q38 46 4 43Q38 40 42 3Z" fill="white" stroke="#221b1a" stroke-width="4" stroke-linejoin="round"/></svg><img class="dog" src="blade.png" alt="Blade, notre bouledogue français au collier rouge"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M32 2Q35 30 63 33Q35 36 32 64Q29 36 1 33Q29 30 32 2Z" fill="white" stroke="#221b1a" stroke-width="4" stroke-linejoin="round"/></svg></div></div></section>
 <article id="jeu"><button id="trailer" aria-label="Voir la vidéo de Ciao Panino ! — 18 secondes"><img src="banniere.jpg" alt="Le burger de Ciao Panino survole la terrasse d’une trattoria"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0L16 8 2 16Z"/></svg>Voir la vidéo · 0:18</span></button><div><div class="label red">En préparation sur Android</div><h2>Ciao Panino !</h2><p>Un coup de poêle et ton burger décolle ! Rebondis sur les brioches, attrape les bonus et garde un peu de carburant pour battre ton record de distance.</p></div></article>
-<details><summary>Voir les captures du jeu</summary><div class="shots"><a href="01-vol1.jpg"><img loading="lazy" src="01-vol1.jpg" alt="Agrandir la capture 1 de Ciao Panino !"></a><a href="02-vol0.jpg"><img loading="lazy" src="02-vol0.jpg" alt="Agrandir la capture 2 de Ciao Panino !"></a><a href="03-vol2.jpg"><img loading="lazy" src="03-vol2.jpg" alt="Agrandir la capture 3 de Ciao Panino !"></a></div></details></main>
+<details><summary>Voir les captures du jeu</summary><div class="shots"><a href="chef.jpg?v=2180"><img loading="lazy" decoding="async" width="1600" height="900" src="chef.jpg?v=2180" alt="Le chef équipé de la poêle volcanique, prêt à lancer le burger"></a>
+<a href="atelier.jpg?v=2180"><img loading="lazy" decoding="async" width="1600" height="900" src="atelier.jpg?v=2180" alt="La tenue du chef et ses équipements dans l’atelier"></a>
+<a href="elan.jpg?v=2180"><img loading="lazy" decoding="async" width="1600" height="900" src="elan.jpg?v=2180" alt="Le chef prend son élan devant le four à bois"></a>
+<a href="02-vol0.jpg?v=2180"><img loading="lazy" decoding="async" width="1600" height="900" src="02-vol0.jpg?v=2180" alt="Le burger survole les toits de la ville"></a>
+<a href="01-vol1.jpg?v=2180"><img loading="lazy" decoding="async" width="1600" height="900" src="01-vol1.jpg?v=2180" alt="Le burger déploie son deltaplane au-dessus des nuages"></a>
+<a href="03-vol2.jpg?v=2180"><img loading="lazy" decoding="async" width="1600" height="900" src="03-vol2.jpg?v=2180" alt="Le burger traverse le ciel étoilé à plus de 200 km/h"></a></div></details></main>
 <footer id="contact"><span>© MaraLab Games</span><a href="mailto:maralab.contact@gmail.com">maralab.contact@gmail.com</a></footer>
-<dialog aria-label="Le coup de truffe"><button>Fermer</button><video controls playsinline preload="none" aria-label="Bibou lance le jeu d’un coup de truffe"><source media="(orientation: portrait)" src="intro-portrait.mp4" type="video/mp4"><source src="intro.mp4?v=2" type="video/mp4"></video><video hidden controls playsinline preload="none" src="ciao-panino.mp4?v=3" aria-label="Ciao Panino ! Le chef lance le burger, qui rebondit, vole en deltaplane et rejoint les étoiles. Avec la musique et les bruitages du jeu."></video></dialog>
+<dialog aria-label="Le coup de truffe"><button>Fermer</button><video controls playsinline preload="none" aria-label="Bibou lance le jeu d’un coup de truffe"><source media="(orientation: portrait)" src="intro-portrait.mp4" type="video/mp4"><source src="intro.mp4?v=2" type="video/mp4"></video><video hidden controls playsinline preload="none" src="ciao-panino.mp4?v=2180" aria-label="Ciao Panino ! Le chef lance le burger, qui rebondit, vole en deltaplane et rejoint les étoiles. Avec la musique et les bruitages du jeu."></video></dialog>
 <script>
 const modal=document.querySelector('dialog'), videos=modal.querySelectorAll('video');
 ['play','trailer'].forEach((id,i)=>{
